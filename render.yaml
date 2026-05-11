@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: image-utility-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 8000
